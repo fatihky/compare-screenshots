@@ -31,22 +31,22 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.0",
+    "@biomejs/biome": "^2.5.12",
     "@types/ms": "^2.1.0",
-    "@types/node": "^26.0.0",
+    "@types/node": "^26.5.0",
     "@types/papaparse": "^5.5.2",
     "@types/pngjs": "^6.0.5",
     "ts-node": "^10.9.2",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   },
   "dependencies": {
     "@commander-js/extra-typings": "^15.0.0",
     "commander": "^15.0.0",
     "mkdirp": "^3.0.1",
     "ms": "^2.1.3",
-    "papaparse": "^5.5.4",
+    "papaparse": "^5.7.0",
     "pixelmatch": "^7.2.0",
     "pngjs": "^7.0.0",
-    "puppeteer": "^25.2.0"
+    "puppeteer": "^25.10.0"
   }
 }

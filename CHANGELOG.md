@@ -1,3 +1,7 @@
+### UNRELEASED
+
+- build: upgrade deps
+
 ### v0.6.4
 
 - build: upgrade deps

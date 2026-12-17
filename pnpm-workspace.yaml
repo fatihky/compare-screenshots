@@ -2,8 +2,8 @@ allowBuilds:
   puppeteer: true
 minimumReleaseAgeExclude:
   - "@puppeteer/browsers@3.0.5"
-  - puppeteer-core@25.2.0
-  - puppeteer@25.2.0
+  - puppeteer-core@25.2.0 || 26.3.0
+  - puppeteer@25.2.0 || 26.3.0
   - "@biomejs/biome@2.6.9"
   - "@biomejs/cli-android-arm64@2.6.9"
   - "@biomejs/cli-android-x64@2.6.9"
